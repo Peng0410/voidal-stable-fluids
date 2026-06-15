@@ -1,0 +1,26 @@
+# CMake build output
+build/
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Claude Code session files
+.claude/
+**/.claude/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.user
+
+# Compiled objects (in case of out-of-tree builds elsewhere)
+*.o
+*.a
+*.dylib
+*.so
+
+# Xcode derived data
+*.xcworkspace
+*.xcodeproj
+DerivedData/
